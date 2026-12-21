@@ -87,9 +87,12 @@
   .fact p { padding: 16px 18px 20px; font-size: 15px; color: var(--ink); }
   .fact p b { color: var(--violet-deep); }
 
-  /* Resume */
-  .resume-box { border: 1px solid var(--line); border-top: 6px solid var(--violet-deep); border-radius: 14px; padding: 26px; background: #fff; box-shadow: 0 6px 24px rgba(30,27,46,.08); }
-  .resume-box p { margin-bottom: 18px; font-size: 16px; color: var(--ink); }
+  /* Experience */
+  #experience p { margin-bottom: 14px; font-size: 16px; }
+  .exp-list { margin: 16px 0 18px 22px; }
+  .exp-list li { margin-bottom: 12px; font-size: 16px; }
+  .exp-list li b { color: var(--violet-deep); }
+  .resume-links { margin-top: 22px; }
   .btn { display: inline-block; font-weight: 700; font-size: 16px; color: #fff; background: var(--violet-deep); border-radius: 999px; padding: 10px 22px; margin-right: 12px; }
   .btn:hover { text-decoration: none; background: #5B21B6; }
   .btn.mint { background: var(--mint); color: var(--mint-deep-text); }
@@ -100,24 +103,14 @@
   .skills span { font-size: 14px; font-weight: 600; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 999px; padding: 6px 15px; color: var(--ink); }
   .skills span.ai { background: var(--mint); border-color: var(--mint); color: var(--mint-deep-text); }
 
-  /* About — a self-contained rounded panel, not a full-width band.
-     The heading and text live INSIDE the panel with even padding, so
-     there is no background floating above the header. */
-  section.about { border-top: none; padding: 12px 0 44px; }
-  .about-panel { background: var(--mint-pale); border: 1px solid var(--mint-line); border-radius: 18px; padding: 28px 32px; }
-  .about-panel h2 { color: var(--ink); }
-  .about-panel p { font-size: 18px; color: var(--ink); margin-top: 4px; }
-
   /* Footer */
   footer { text-align: center; padding: 36px 20px 48px; color: #fff; background: var(--charcoal); font-size: 15px; }
-  footer b { color: var(--mint); }
-  footer p + p { margin-top: 6px; color: rgba(255,255,255,.75); }
+  footer a { color: var(--mint); }
 
   @media (max-width: 640px) {
     header.hero h1 { font-size: 34px; }
     header.hero .title { font-size: 17px; }
     .contacts { gap: 20px; }
-    .about-panel { padding: 22px; }
     .facts { grid-template-columns: 1fr; }
     nav.topnav .tabs a { padding: 7px 9px; font-size: 13px; }
     nav.topnav .brand { font-size: 15px; }
@@ -131,8 +124,8 @@
     <a class="brand" href="#">Vlad <span>Dakev</span></a>
     <div class="tabs">
       <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
       <a href="#fun-facts">Fun Facts</a>
-      <a href="#resume">Resume</a>
     </div>
   </div>
 </nav>
@@ -184,6 +177,21 @@
     </div>
   </section>
 
+  <section id="experience">
+    <h2>Experience</h2>
+    <p>I'm a Principal Data &amp; AI Analyst (M.S. in Data Science) with 11+ years of experience turning large, messy datasets into decisions executives actually use. Across roles at Verizon in IT strategy, capital management, and AI &amp; Data Market Intelligence, I've built geospatial models, executive dashboards, and practical AI workflows that guide strategic investment.</p>
+    <ul class="exp-list">
+      <li><b>Applied AI Analytics:</b> Integrated modern LLM workflows directly into SQL and Google BigQuery pipelines, cutting turnaround times on complex analysis and saving 200+ hours a year across the team.</li>
+      <li><b>Geospatial &amp; Market Intelligence:</b> Built nationwide location scoring and competitive intelligence covering 150M+ U.S. addresses to evaluate market gaps, risks, and expansion opportunities.</li>
+      <li><b>Executive Decision Support:</b> Turned complex operational and external datasets into clear narratives, KPIs, and BI tools that senior leaders rely on.</li>
+    </ul>
+    <p>Open to Principal, Lead, and Senior individual contributor roles in Data Analytics, Business Intelligence, and Product Analytics (Tampa, FL or Remote US).</p>
+    <div class="resume-links">
+      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Download resume (PDF)</a>
+      <a class="btn mint" href="https://www.linkedin.com/in/vlad-dakev" target="_blank" rel="noopener">View on LinkedIn</a>
+    </div>
+  </section>
+
   <section id="fun-facts">
     <h2>Fun Facts</h2>
     <p class="sub">A few things about me beyond work.</p>
@@ -207,27 +215,10 @@
     </div>
   </section>
 
-  <section id="resume">
-    <h2>Resume</h2>
-    <div class="resume-box">
-      <p>Principal-level data and AI analyst with 11+ years at Verizon building reporting, pipelines, and geospatial intelligence. Now open to Principal and Senior roles in data analytics, business intelligence, and product analytics.</p>
-      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Download resume (PDF)</a>
-      <a class="btn mint" href="https://www.linkedin.com/in/vlad-dakev" target="_blank" rel="noopener">View on LinkedIn</a>
-    </div>
-  </section>
-
-  <section class="about">
-    <div class="about-panel">
-      <h2>About</h2>
-      <p>Data and analytics leader with 11+ years turning large, messy datasets into decisions, building the reporting, dashboards, and geospatial intelligence that executives actually use.</p>
-    </div>
-  </section>
-
 </main>
 
 <footer>
-  <p><b>Open to Principal and Senior roles</b> in data analytics, business intelligence, and product analytics. Tampa or remote US.</p>
-  <p>vladdakev@gmail.com · (847) 212-1282 · Tampa, FL</p>
+  <p><a href="mailto:vladdakev@gmail.com">vladdakev@gmail.com</a> · Tampa, FL · Remote US</p>
 </footer>
 
 </body>
