@@ -3,47 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Vlad Dakev — Principal Data & AI Analyst. The bridge between AI and analytics: data visualization, analytics, and geospatial intelligence. Tampa, FL · Remote US.">
+<meta name="description" content="Vlad Dakev — Data Visualization, Analytics & Geospatial Intelligence. AI-accelerated analytics that leaders actually trust. Tampa, FL · Remote US.">
 <title>Vlad Dakev — Data Visualization & Analytics</title>
 <style>
-  /* Grey / yellow scheme — from the "Color Create" palette:
-     cream #EDE9C1, pale yellow #EEE5A2, soft yellow #E9CD6A,
-     mustard #E3C04D, mid grey #B0ADAA, light grey #D6D3D3 */
+  /* Mint + violet scheme.
+     Mint carries the energy (fresh, modern, AI-forward); violet adds
+     depth and contrast. Rule: mint for light-on-dark and large accents,
+     deep violet for text-level accents on light backgrounds, pale tints
+     for fills. Never mint text on white, never violet text on dark. */
   :root {
-    --ink: #2B2B2B;          /* warm charcoal — all body text */
-    --charcoal: #262624;     /* dark sections */
-    --charcoal-2: #3D3D3A;
-    --mustard: #E3C04D;      /* primary accent */
-    --soft-yellow: #E9CD6A;
-    --pale-yellow: #EEE5A2;
-    --cream: #EDE9C1;        /* About background — warm, clearly not white */
-    --grey-mid: #B0ADAA;
-    --grey-light: #D6D3D3;
-    --line: #DDDAD6;
-    --bg-soft: #F4F3F0;
+    --ink: #232323;          /* warm near-black — all body text */
+    --ink-soft: #6E6A66;     /* secondary text */
+    --mint: #5EEAD4;         /* bright mint — dark-background accents */
+    --mint-soft: #A7F3D0;    /* soft mint — fills on light */
+    --mint-pale: #EAFBF4;    /* palest mint — panel background */
+    --mint-line: #C9F2DF;    /* mint border */
+    --mint-deep-text: #0F3D33; /* dark teal — text on mint fills */
+    --violet: #8B7CFF;       /* bright violet — dark-background accents */
+    --violet-deep: #6D28D9;  /* deep violet — links & badges on light */
+    --violet-pale: #F1EFFC;  /* palest violet — alt fills */
+    --charcoal: #1E1B2E;     /* dark violet-charcoal — hero & footer */
+    --charcoal-2: #2D2A4A;
+    --line: #E2E0EA;
+    --bg-soft: #F5F4F8;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); line-height: 1.6; background: #fff; }
-  a { color: #8A6D1B; text-decoration: none; }
+  a { color: var(--violet-deep); text-decoration: none; }
   a:hover { text-decoration: underline; }
   .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
 
-  /* Hero — dark charcoal block, mustard accent */
-  header.hero { text-align: center; padding: 64px 20px 48px; background: linear-gradient(135deg, #1C1C1A 0%, var(--charcoal) 50%, var(--charcoal-2) 100%); color: #fff; }
-  header.hero img.photo { width: 176px; height: 176px; object-fit: cover; object-position: 50% 35%; border-radius: 50%; border: 4px solid #fff; box-shadow: 0 0 0 4px var(--mustard), 0 14px 32px rgba(0,0,0,.45); }
+  /* Hero — dark violet-charcoal block, mint accent */
+  header.hero { text-align: center; padding: 64px 20px 48px; background: linear-gradient(135deg, #17141F 0%, var(--charcoal) 50%, var(--charcoal-2) 100%); color: #fff; }
+  header.hero img.photo { width: 176px; height: 176px; object-fit: cover; object-position: 50% 35%; border-radius: 50%; border: 4px solid #fff; box-shadow: 0 0 0 4px var(--mint), 0 14px 32px rgba(0,0,0,.45); }
   header.hero h1 { font-size: 46px; letter-spacing: -1px; margin-top: 22px; line-height: 1.1; color: #fff; }
-  header.hero h1 .accent { color: var(--mustard); }
+  header.hero h1 .accent { color: var(--mint); }
   header.hero .title { font-size: 20px; font-weight: 600; color: rgba(255,255,255,.92); margin-top: 10px; }
-  header.hero .title strong { color: #fff; font-weight: 700; }
-  header.hero .bridge { font-size: 17px; color: var(--soft-yellow); margin-top: 12px; font-weight: 600; }
+  header.hero .bridge { font-size: 17px; color: var(--mint); margin-top: 12px; font-weight: 600; }
   header.hero .creds { font-size: 14px; color: rgba(255,255,255,.65); margin-top: 8px; letter-spacing: .02em; }
   header.hero .loc { font-size: 15px; color: rgba(255,255,255,.7); margin-top: 6px; }
 
-  /* Contact circles — mustard fill, charcoal icons */
+  /* Contact circles — mint fill, dark icons */
   .contacts { display: flex; justify-content: center; gap: 28px; margin-top: 30px; }
   .contacts a { display: flex; flex-direction: column; align-items: center; gap: 8px; color: #fff; font-size: 13px; font-weight: 600; }
-  .contacts a:hover { text-decoration: none; color: var(--soft-yellow); }
-  .contacts .circle { width: 56px; height: 56px; border-radius: 50%; background: var(--mustard); display: flex; align-items: center; justify-content: center; transition: transform .15s ease; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
+  .contacts a:hover { text-decoration: none; color: var(--mint); }
+  .contacts .circle { width: 56px; height: 56px; border-radius: 50%; background: var(--mint); display: flex; align-items: center; justify-content: center; transition: transform .15s ease; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
   .contacts a:hover .circle { transform: translateY(-3px) scale(1.05); }
   .contacts svg { width: 24px; height: 24px; fill: var(--ink); }
   .contacts svg.stroke { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -52,39 +56,42 @@
   section { padding: 44px 0; }
   section + section { border-top: 1px solid var(--line); }
   h2 { font-size: 26px; color: var(--ink); margin-bottom: 6px; }
-  h2::after { content: ""; display: block; width: 52px; height: 4px; background: var(--mustard); border-radius: 2px; margin-top: 8px; }
-  .sub { color: #6E6A66; margin-bottom: 22px; }
+  h2::after { content: ""; display: block; width: 52px; height: 4px; background: var(--mint); border-radius: 2px; margin-top: 8px; }
+  .sub { color: var(--ink-soft); margin-bottom: 22px; }
 
   /* Project card */
-  .card { border: 1px solid var(--line); border-top: 6px solid var(--mustard); border-radius: 14px; padding: 26px; background: #fff; box-shadow: 0 6px 24px rgba(43,43,43,.10); }
+  .card { border: 1px solid var(--line); border-top: 6px solid var(--mint); border-radius: 14px; padding: 26px; background: #fff; box-shadow: 0 6px 24px rgba(30,27,46,.10); }
   .card h3 { font-size: 22px; color: var(--ink); }
-  .badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--ink); background: var(--mustard); border-radius: 999px; padding: 2px 10px; margin-left: 8px; vertical-align: middle; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; color: #fff; background: var(--violet-deep); border-radius: 999px; padding: 2px 10px; margin-left: 8px; vertical-align: middle; }
   .card p { margin: 12px 0; font-size: 16px; color: var(--ink); }
   .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
-  .tags span { font-size: 13px; font-weight: 600; background: var(--cream); color: var(--ink); border-radius: 999px; padding: 4px 13px; }
-  .card .links a { font-weight: 700; margin-right: 22px; font-size: 16px; color: #8A6D1B; }
-  .more { margin-top: 20px; color: #6E6A66; font-size: 15px; }
+  .tags span { font-size: 13px; font-weight: 600; background: var(--mint-pale); color: var(--ink); border-radius: 999px; padding: 4px 13px; }
+  .card .links a { font-weight: 700; margin-right: 22px; font-size: 16px; color: var(--violet-deep); }
+  .more { margin-top: 20px; color: var(--ink-soft); font-size: 15px; }
 
   /* Skills */
   .skills { display: flex; flex-wrap: wrap; gap: 10px; }
   .skills span { font-size: 14px; font-weight: 600; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 999px; padding: 6px 15px; color: var(--ink); }
-  .skills span.ai { background: var(--mustard); border-color: var(--mustard); }
+  .skills span.ai { background: var(--mint); border-color: var(--mint); color: var(--mint-deep-text); }
 
-  /* About — cream background, dark text. Explicit colors so
-     nothing can inherit white-on-white. */
-  section.about { background: var(--cream); }
-  section.about h2 { color: var(--ink); }
-  section.about p { font-size: 18px; max-width: 680px; color: var(--ink); }
+  /* About — a self-contained rounded panel, not a full-width band.
+     The heading and text live INSIDE the panel with even padding, so
+     there is no background floating above the header. */
+  section.about { border-top: none; padding: 12px 0 44px; }
+  .about-panel { background: var(--mint-pale); border: 1px solid var(--mint-line); border-radius: 18px; padding: 28px 32px; }
+  .about-panel h2 { color: var(--ink); }
+  .about-panel p { font-size: 18px; color: var(--ink); margin-top: 4px; }
 
   /* Footer */
   footer { text-align: center; padding: 36px 20px 48px; color: #fff; background: var(--charcoal); font-size: 15px; }
-  footer b { color: var(--mustard); }
+  footer b { color: var(--mint); }
   footer p + p { margin-top: 6px; color: rgba(255,255,255,.75); }
 
   @media (max-width: 640px) {
     header.hero h1 { font-size: 34px; }
     header.hero .title { font-size: 17px; }
     .contacts { gap: 20px; }
+    .about-panel { padding: 22px; }
   }
 </style>
 </head>
@@ -94,7 +101,7 @@
   <img class="photo" src="headshot-linkedin.jpg" alt="Vlad Dakev">
   <h1>Vlad <span class="accent">Dakev</span></h1>
   <p class="title">Data Visualization, Analytics &amp; Geospatial Intelligence</p>
-  <p class="bridge">The bridge between AI and analytics — I turn AI capabilities into decisions teams can trust.</p>
+  <p class="bridge">AI-accelerated analytics that leaders actually trust.</p>
   <p class="creds">Claude Certified Associate (CCAO-F) · AI / LLM analytics · Google AI Professional Certified</p>
   <p class="loc">Tampa, FL · Remote US</p>
   <div class="contacts">
@@ -138,8 +145,10 @@
   </section>
 
   <section class="about">
-    <h2>About</h2>
-    <p>Data and analytics leader with 11+ years turning large, messy datasets into decisions — building the reporting, dashboards, and geospatial intelligence that executives actually use.</p>
+    <div class="about-panel">
+      <h2>About</h2>
+      <p>Data and analytics leader with 11+ years turning large, messy datasets into decisions — building the reporting, dashboards, and geospatial intelligence that executives actually use.</p>
+    </div>
   </section>
 
 </main>
