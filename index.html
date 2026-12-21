@@ -69,6 +69,32 @@
   .card .links a { font-weight: 700; margin-right: 22px; font-size: 16px; color: var(--violet-deep); }
   .more { margin-top: 20px; color: var(--ink-soft); font-size: 15px; }
 
+  /* Top nav — sticky tabs */
+  nav.topnav { position: sticky; top: 0; z-index: 50; background: var(--charcoal); border-bottom: 2px solid var(--mint); }
+  nav.topnav .nav-inner { max-width: 860px; margin: 0 auto; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; height: 52px; }
+  nav.topnav .brand { color: #fff; font-weight: 800; font-size: 17px; letter-spacing: -.02em; }
+  nav.topnav .brand span { color: var(--mint); }
+  nav.topnav .tabs { display: flex; gap: 4px; }
+  nav.topnav .tabs a { color: rgba(255,255,255,.85); font-size: 14px; font-weight: 600; padding: 7px 13px; border-radius: 999px; }
+  nav.topnav .tabs a:hover { color: #fff; background: rgba(255,255,255,.12); text-decoration: none; }
+  nav.topnav .tabs a.active { color: var(--mint-deep-text); background: var(--mint); }
+
+  /* Fun facts */
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .fact { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 6px 24px rgba(30,27,46,.08); }
+  .fact .fact-photo { height: 180px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--mint-pale), var(--violet-pale)); color: var(--ink-soft); font-size: 14px; font-weight: 600; }
+  .fact .fact-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .fact p { padding: 16px 18px 20px; font-size: 15px; color: var(--ink); }
+  .fact p b { color: var(--violet-deep); }
+
+  /* Resume */
+  .resume-box { border: 1px solid var(--line); border-top: 6px solid var(--violet-deep); border-radius: 14px; padding: 26px; background: #fff; box-shadow: 0 6px 24px rgba(30,27,46,.08); }
+  .resume-box p { margin-bottom: 18px; font-size: 16px; color: var(--ink); }
+  .btn { display: inline-block; font-weight: 700; font-size: 16px; color: #fff; background: var(--violet-deep); border-radius: 999px; padding: 10px 22px; margin-right: 12px; }
+  .btn:hover { text-decoration: none; background: #5B21B6; }
+  .btn.mint { background: var(--mint); color: var(--mint-deep-text); }
+  .btn.mint:hover { background: var(--mint-soft); }
+
   /* Skills */
   .skills { display: flex; flex-wrap: wrap; gap: 10px; }
   .skills span { font-size: 14px; font-weight: 600; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 999px; padding: 6px 15px; color: var(--ink); }
@@ -92,10 +118,24 @@
     header.hero .title { font-size: 17px; }
     .contacts { gap: 20px; }
     .about-panel { padding: 22px; }
+    .facts { grid-template-columns: 1fr; }
+    nav.topnav .tabs a { padding: 7px 9px; font-size: 13px; }
+    nav.topnav .brand { font-size: 15px; }
   }
 </style>
 </head>
 <body>
+
+<nav class="topnav">
+  <div class="nav-inner">
+    <a class="brand" href="#">Vlad <span>Dakev</span></a>
+    <div class="tabs">
+      <a href="#projects">Projects</a>
+      <a href="#fun-facts">Fun Facts</a>
+      <a href="#resume">Resume</a>
+    </div>
+  </div>
+</nav>
 
 <header class="hero">
   <img class="photo" src="headshot-linkedin.jpg" alt="Vlad Dakev">
@@ -122,7 +162,7 @@
 
 <main class="wrap">
 
-  <section>
+  <section id="projects">
     <h2>Projects</h2>
     <p class="sub">Work that shows how I think — AI-assisted, human-verified, built end to end from public data.</p>
     <div class="card">
@@ -141,6 +181,38 @@
     <h2>Core skills</h2>
     <div class="skills">
       <span class="ai">AI-Enabled Workflows</span><span class="ai">Generative AI / LLMs</span><span>SQL</span><span>Python</span><span>Google BigQuery</span><span>Tableau</span><span>Power BI</span><span>Alteryx</span><span>Geospatial Analytics</span><span>Executive Dashboards</span><span>A/B Testing &amp; Metrics</span><span>ETL / ELT</span><span>Data Modeling</span>
+    </div>
+  </section>
+
+  <section id="fun-facts">
+    <h2>Fun Facts</h2>
+    <p class="sub">A few things about me beyond the dashboards.</p>
+    <div class="facts">
+      <div class="fact">
+        <div class="fact-photo"><img src="fun-bears.jpg" alt="Vlad in a Chicago Bears jersey at a stadium"></div>
+        <p><b>Chicago sports fan.</b> Bears and Bulls, through thick and thin. I grew up near Chicago, IL.</p>
+      </div>
+      <div class="fact">
+        <div class="fact-photo"><img src="fun-tornado.jpg" alt="Vlad smiling with a tornado behind him in Oklahoma"></div>
+        <p><b>Storm chaser.</b> I once chased tornadoes across the country in a van — and was in El Reno, Oklahoma during the widest tornado in recorded history (2.6 miles wide).</p>
+      </div>
+      <div class="fact">
+        <div class="fact-photo"><img src="fun-pickleball.jpg" alt="Vlad playing pickleball at sunset"></div>
+        <p><b>Pickleball player.</b> Avid player, intermediate working toward advanced — third-shot drops, dinks, and cross-court patterns.</p>
+      </div>
+      <div class="fact">
+        <div class="fact-photo"><img src="fun-salem.jpg" alt="Salem the black cat lying on the couch"></div>
+        <p><b>Animal person.</b> I get along with all animals, but especially cats!</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume">
+    <h2>Resume</h2>
+    <div class="resume-box">
+      <p>Principal-level data and AI analyst — 11+ years at Verizon building reporting, pipelines, and geospatial intelligence, now open to Principal and Senior roles in data analytics, business intelligence, and product analytics.</p>
+      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Download resume (PDF)</a>
+      <a class="btn mint" href="https://www.linkedin.com/in/vlad-dakev" target="_blank" rel="noopener">View on LinkedIn</a>
     </div>
   </section>
 
